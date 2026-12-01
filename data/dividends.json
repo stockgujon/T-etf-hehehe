@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T07:45:28.034423+08:00",
+  "updated_at": "2026-12-01T16:28:11.472986+08:00",
   "events": [
     {
       "code": "00939",
@@ -17855,6 +17855,294 @@
       "category": "高股息",
       "ex_date": "2026-12-10",
       "amount": 0.06,
+      "status": "announced"
+    },
+    {
+      "code": "00401A",
+      "name": "主動摩根台灣鑫收",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-14",
+      "amount": 0.133,
+      "status": "announced"
+    },
+    {
+      "code": "00936",
+      "name": "台新永續高息中小",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-15",
+      "amount": 0.12,
+      "status": "announced"
+    },
+    {
+      "code": "00962",
+      "name": "台新AI優息動能",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-15",
+      "amount": 0.02,
+      "status": "announced"
+    },
+    {
+      "code": "00404A",
+      "name": "主動聯博動能50",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.3,
+      "status": "announced"
+    },
+    {
+      "code": "00730",
+      "name": "富邦臺灣優質高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.12,
+      "status": "announced"
+    },
+    {
+      "code": "00881",
+      "name": "國泰台灣科技龍頭",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 1.35,
+      "status": "announced"
+    },
+    {
+      "code": "00896",
+      "name": "中信綠能及電動車",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.3,
+      "status": "announced"
+    },
+    {
+      "code": "00900",
+      "name": "富邦特選高股息30",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.125,
+      "status": "announced"
+    },
+    {
+      "code": "00915",
+      "name": "凱基優選高股息30",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.6,
+      "status": "announced"
+    },
+    {
+      "code": "00919",
+      "name": "群益台灣精選高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 1.25,
+      "status": "announced"
+    },
+    {
+      "code": "00921",
+      "name": "兆豐龍頭等權重",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.8,
+      "status": "announced"
+    },
+    {
+      "code": "00926",
+      "name": "凱基全球菁英55",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 1.9,
+      "status": "announced"
+    },
+    {
+      "code": "00934",
+      "name": "中信成長高股息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.4,
+      "status": "announced"
+    },
+    {
+      "code": "00943",
+      "name": "兆豐電子高息等權",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.22,
+      "status": "announced"
+    },
+    {
+      "code": "00944",
+      "name": "野村趨勢動能高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.109,
+      "status": "announced"
+    },
+    {
+      "code": "00945B",
+      "name": "凱基美國非投等債",
+      "market": "TWSE",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.097,
+      "status": "announced"
+    },
+    {
+      "code": "00952",
+      "name": "凱基台灣AI50",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.12,
+      "status": "announced"
+    },
+    {
+      "code": "00961",
+      "name": "FT臺灣永續高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.06,
+      "status": "announced"
+    },
+    {
+      "code": "00963",
+      "name": "中信全球高股息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.1,
+      "status": "announced"
+    },
+    {
+      "code": "00964",
+      "name": "中信亞太高股息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.08,
+      "status": "announced"
+    },
+    {
+      "code": "00971",
+      "name": "野村美國研發龍頭",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 1.0,
+      "status": "announced"
+    },
+    {
+      "code": "00972",
+      "name": "野村日本動能高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.22,
+      "status": "announced"
+    },
+    {
+      "code": "00981A",
+      "name": "主動統一台股增長",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.47,
+      "status": "announced"
+    },
+    {
+      "code": "00981T",
+      "name": "平衡凱基雙核收息",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.082,
+      "status": "announced"
+    },
+    {
+      "code": "00982D",
+      "name": "主動富邦動態入息",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.052,
+      "status": "announced"
+    },
+    {
+      "code": "00983D",
+      "name": "主動富邦複合收益",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.061,
+      "status": "announced"
+    },
+    {
+      "code": "00991B",
+      "name": "貝萊德A級公司債",
+      "market": "TWSE",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.074,
+      "status": "announced"
+    },
+    {
+      "code": "00999A",
+      "name": "主動野村臺灣高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-16",
+      "amount": 0.132,
+      "status": "announced"
+    },
+    {
+      "code": "00728",
+      "name": "第一金工業30",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2026-12-18",
+      "amount": 2.706,
+      "status": "announced"
+    },
+    {
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-18",
+      "amount": 1.55,
+      "status": "announced"
+    },
+    {
+      "code": "00713",
+      "name": "元大台灣高息低波",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-21",
+      "amount": 1.25,
+      "status": "announced"
+    },
+    {
+      "code": "00907",
+      "name": "永豐優息存股",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-12-23",
+      "amount": 0.268,
       "status": "announced"
     }
   ]
