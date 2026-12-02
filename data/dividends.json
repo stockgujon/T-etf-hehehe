@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:28:11.472986+08:00",
+  "updated_at": "2026-12-02T23:11:19.537861+08:00",
   "events": [
     {
       "code": "00939",
@@ -17792,7 +17792,7 @@
       "category": "高股息",
       "ex_date": "2026-12-01",
       "amount": 0.15,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00984D",
@@ -17801,7 +17801,16 @@
       "category": "一般股票型",
       "ex_date": "2026-12-01",
       "amount": 0.085,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00986B",
+      "name": "FT金融債10+",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-01",
+      "amount": 0.02,
+      "status": "actual"
     },
     {
       "code": "00406A",
@@ -17876,24 +17885,6 @@
       "status": "announced"
     },
     {
-      "code": "00962",
-      "name": "台新AI優息動能",
-      "market": "TWSE",
-      "category": "高股息",
-      "ex_date": "2026-12-15",
-      "amount": 0.02,
-      "status": "announced"
-    },
-    {
-      "code": "00404A",
-      "name": "主動聯博動能50",
-      "market": "TWSE",
-      "category": "一般股票型",
-      "ex_date": "2026-12-16",
-      "amount": 0.3,
-      "status": "announced"
-    },
-    {
       "code": "00730",
       "name": "富邦臺灣優質高息",
       "market": "TWSE",
@@ -17909,15 +17900,6 @@
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 1.35,
-      "status": "announced"
-    },
-    {
-      "code": "00896",
-      "name": "中信綠能及電動車",
-      "market": "TWSE",
-      "category": "一般股票型",
-      "ex_date": "2026-12-16",
-      "amount": 0.3,
       "status": "announced"
     },
     {
@@ -17957,15 +17939,6 @@
       "status": "announced"
     },
     {
-      "code": "00926",
-      "name": "凱基全球菁英55",
-      "market": "TWSE",
-      "category": "一般股票型",
-      "ex_date": "2026-12-16",
-      "amount": 1.9,
-      "status": "announced"
-    },
-    {
       "code": "00934",
       "name": "中信成長高股息",
       "market": "TWSE",
@@ -17990,24 +17963,6 @@
       "category": "高股息",
       "ex_date": "2026-12-16",
       "amount": 0.109,
-      "status": "announced"
-    },
-    {
-      "code": "00945B",
-      "name": "凱基美國非投等債",
-      "market": "TWSE",
-      "category": "債券型",
-      "ex_date": "2026-12-16",
-      "amount": 0.097,
-      "status": "announced"
-    },
-    {
-      "code": "00952",
-      "name": "凱基台灣AI50",
-      "market": "TWSE",
-      "category": "一般股票型",
-      "ex_date": "2026-12-16",
-      "amount": 0.12,
       "status": "announced"
     },
     {
@@ -18038,15 +17993,6 @@
       "status": "announced"
     },
     {
-      "code": "00971",
-      "name": "野村美國研發龍頭",
-      "market": "TWSE",
-      "category": "一般股票型",
-      "ex_date": "2026-12-16",
-      "amount": 1.0,
-      "status": "announced"
-    },
-    {
       "code": "00972",
       "name": "野村日本動能高息",
       "market": "TWSE",
@@ -18065,39 +18011,12 @@
       "status": "announced"
     },
     {
-      "code": "00981T",
-      "name": "平衡凱基雙核收息",
-      "market": "TWSE",
-      "category": "一般股票型",
-      "ex_date": "2026-12-16",
-      "amount": 0.082,
-      "status": "announced"
-    },
-    {
       "code": "00982D",
       "name": "主動富邦動態入息",
       "market": "TWSE",
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 0.052,
-      "status": "announced"
-    },
-    {
-      "code": "00983D",
-      "name": "主動富邦複合收益",
-      "market": "TWSE",
-      "category": "一般股票型",
-      "ex_date": "2026-12-16",
-      "amount": 0.061,
-      "status": "announced"
-    },
-    {
-      "code": "00991B",
-      "name": "貝萊德A級公司債",
-      "market": "TWSE",
-      "category": "債券型",
-      "ex_date": "2026-12-16",
-      "amount": 0.074,
       "status": "announced"
     },
     {
@@ -18110,12 +18029,21 @@
       "status": "announced"
     },
     {
-      "code": "00728",
-      "name": "第一金工業30",
+      "code": "00710B",
+      "name": "復華彭博非投等債",
       "market": "TWSE",
-      "category": "一般股票型",
-      "ex_date": "2026-12-18",
-      "amount": 2.706,
+      "category": "債券型",
+      "ex_date": "2026-12-17",
+      "amount": 0.39,
+      "status": "announced"
+    },
+    {
+      "code": "00711B",
+      "name": "復華彭博新興債",
+      "market": "TWSE",
+      "category": "債券型",
+      "ex_date": "2026-12-17",
+      "amount": 0.2,
       "status": "announced"
     },
     {
