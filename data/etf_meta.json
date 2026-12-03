@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T23:11:19.537861+08:00",
+  "updated_at": "2026-12-04T03:32:28.839017+08:00",
   "etfs": {
     "00400A": {
       "code": "00400A",
@@ -67,12 +67,13 @@
       "name": "主動中信台灣收益",
       "market": "TWSE",
       "category": "一般股票型",
-      "frequency": "雙月配",
+      "frequency": "月配",
       "freq_months": [
         7,
         9,
         10,
-        11
+        11,
+        12
       ]
     },
     "00407A": {
@@ -176,6 +177,22 @@
     "00422A": {
       "code": "00422A",
       "name": "主動摩根歐洲鑫收",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "frequency": "未知",
+      "freq_months": []
+    },
+    "00423A": {
+      "code": "00423A",
+      "name": "主動聯博全球高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "frequency": "未知",
+      "freq_months": []
+    },
+    "00425A": {
+      "code": "00425A",
+      "name": "主動聯博未來龍頭",
       "market": "TWSE",
       "category": "一般股票型",
       "frequency": "未知",
@@ -2038,7 +2055,7 @@
       "name": "野村日本動能高息",
       "market": "TWSE",
       "category": "高股息",
-      "frequency": "半年配",
+      "frequency": "季配",
       "freq_months": [
         9
       ]
