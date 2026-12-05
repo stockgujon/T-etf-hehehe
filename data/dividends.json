@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-04T03:32:28.839017+08:00",
+  "updated_at": "2026-12-05T08:46:39.399559+08:00",
   "events": [
-    {
-      "code": "00939",
-      "name": "統一台灣高息動能",
-      "market": "TWSE",
-      "category": "高股息",
-      "ex_date": "2024-12-03",
-      "amount": 0.063,
-      "status": "actual"
-    },
-    {
-      "code": "00950B",
-      "name": "凱基A級公司債",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2024-12-03",
-      "amount": 0.08,
-      "status": "actual"
-    },
     {
       "code": "00959B",
       "name": "大華投等美債15Y+",
@@ -8216,6 +8198,15 @@
       "category": "一般股票型",
       "ex_date": "2025-12-16",
       "amount": 1.0,
+      "status": "actual"
+    },
+    {
+      "code": "00972",
+      "name": "野村日本動能高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2025-12-16",
+      "amount": 0.27,
       "status": "actual"
     },
     {
@@ -17855,7 +17846,7 @@
       "category": "高股息",
       "ex_date": "2026-12-03",
       "amount": 0.058,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00953B",
@@ -17864,7 +17855,34 @@
       "category": "債券型",
       "ex_date": "2026-12-03",
       "amount": 0.067,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00959B",
+      "name": "大華投等美債15Y+",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-03",
+      "amount": 0.048,
+      "status": "actual"
+    },
+    {
+      "code": "00983B",
+      "name": "大華優利美公債20",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-03",
+      "amount": 0.063,
+      "status": "actual"
+    },
+    {
+      "code": "00984B",
+      "name": "大華優利美A債15",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-03",
+      "amount": 0.081,
+      "status": "actual"
     },
     {
       "code": "00985B",
@@ -17873,7 +17891,7 @@
       "category": "債券型",
       "ex_date": "2026-12-03",
       "amount": 0.053,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00400A",
