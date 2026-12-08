@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-07T08:08:19.397921+08:00",
+  "updated_at": "2026-12-08T14:42:20.234158+08:00",
   "events": [
-    {
-      "code": "00959B",
-      "name": "大華投等美債15Y+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2024-12-04",
-      "amount": 0.052,
-      "status": "actual"
-    },
-    {
-      "code": "00946",
-      "name": "群益科技高息成長",
-      "market": "TWSE",
-      "category": "高股息",
-      "ex_date": "2024-12-06",
-      "amount": 0.041,
-      "status": "actual"
-    },
-    {
-      "code": "00953B",
-      "name": "群益優選非投等債",
-      "market": "TWSE",
-      "category": "債券型",
-      "ex_date": "2024-12-06",
-      "amount": 0.07,
-      "status": "actual"
-    },
     {
       "code": "00940",
       "name": "元大台灣價值高息",
@@ -10658,6 +10631,15 @@
       "status": "actual"
     },
     {
+      "code": "00972",
+      "name": "野村日本動能高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-03-17",
+      "amount": 0.27,
+      "status": "actual"
+    },
+    {
       "code": "00980D",
       "name": "主動聯博投等入息",
       "market": "TPEx",
@@ -12959,6 +12941,15 @@
       "category": "高股息",
       "ex_date": "2026-06-16",
       "amount": 0.106,
+      "status": "actual"
+    },
+    {
+      "code": "00972",
+      "name": "野村日本動能高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2026-06-16",
+      "amount": 0.22,
       "status": "actual"
     },
     {
