@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:42:20.234158+08:00",
+  "updated_at": "2026-12-09T11:27:42.320273+08:00",
   "events": [
     {
       "code": "00940",
@@ -17891,7 +17891,7 @@
       "category": "高股息",
       "ex_date": "2026-12-08",
       "amount": 0.06,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00940",
