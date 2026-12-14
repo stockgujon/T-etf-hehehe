@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:31:39.065378+08:00",
+  "updated_at": "2026-12-14T15:40:51.873699+08:00",
   "etfs": {
     "00400A": {
       "code": "00400A",
@@ -194,6 +194,14 @@
     "00425A": {
       "code": "00425A",
       "name": "主動聯博未來龍頭",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "frequency": "未知",
+      "freq_months": []
+    },
+    "00427A": {
+      "code": "00427A",
+      "name": "匯豐PLUS台灣AI動能主動式ETF",
       "market": "TWSE",
       "category": "一般股票型",
       "frequency": "未知",
