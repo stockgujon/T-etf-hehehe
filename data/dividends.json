@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:40:51.873699+08:00",
+  "updated_at": "2026-12-15T21:45:32.419574+08:00",
   "events": [
     {
       "code": "00936",
@@ -17900,7 +17900,7 @@
       "category": "一般股票型",
       "ex_date": "2026-12-14",
       "amount": 0.133,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00936",
@@ -18097,7 +18097,7 @@
       "market": "TWSE",
       "category": "一般股票型",
       "ex_date": "2026-12-16",
-      "amount": 0.47,
+      "amount": 0.16,
       "status": "announced"
     },
     {
@@ -18215,6 +18215,15 @@
       "category": "高股息",
       "ex_date": "2026-12-23",
       "amount": 0.268,
+      "status": "announced"
+    },
+    {
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2027-01-04",
+      "amount": 0.138,
       "status": "announced"
     }
   ]
