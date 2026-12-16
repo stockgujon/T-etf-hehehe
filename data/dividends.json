@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:45:32.419574+08:00",
+  "updated_at": "2026-12-16T16:36:17.450000+08:00",
   "events": [
     {
       "code": "00936",
@@ -17909,7 +17909,16 @@
       "category": "高股息",
       "ex_date": "2026-12-15",
       "amount": 0.12,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00942B",
+      "name": "台新美A公司債20+",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-15",
+      "amount": 0.062,
+      "status": "actual"
     },
     {
       "code": "00962",
@@ -17918,7 +17927,34 @@
       "category": "高股息",
       "ex_date": "2026-12-15",
       "amount": 0.02,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00970B",
+      "name": "台新BBB投等債20+",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-15",
+      "amount": 0.05,
+      "status": "actual"
+    },
+    {
+      "code": "00980B",
+      "name": "台新特選IG債10+",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-15",
+      "amount": 0.047,
+      "status": "actual"
+    },
+    {
+      "code": "00989B",
+      "name": "台新美國非投等債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-15",
+      "amount": 0.066,
+      "status": "actual"
     },
     {
       "code": "00404A",
@@ -18224,6 +18260,24 @@
       "category": "一般股票型",
       "ex_date": "2027-01-04",
       "amount": 0.138,
+      "status": "announced"
+    },
+    {
+      "code": "00939",
+      "name": "統一台灣高息動能",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2027-01-04",
+      "amount": 0.15,
+      "status": "announced"
+    },
+    {
+      "code": "00984D",
+      "name": "主動聯博全球非投",
+      "market": "TWSE",
+      "category": "一般股票型",
+      "ex_date": "2027-01-04",
+      "amount": 0.085,
       "status": "announced"
     }
   ]
