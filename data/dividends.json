@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:36:17.450000+08:00",
+  "updated_at": "2026-12-17T07:57:40.928472+08:00",
   "events": [
     {
       "code": "00936",
@@ -17963,7 +17963,16 @@
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 0.3,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00687B",
+      "name": "國泰20年美債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.331,
+      "status": "actual"
     },
     {
       "code": "00730",
@@ -17972,7 +17981,142 @@
       "category": "高股息",
       "ex_date": "2026-12-16",
       "amount": 0.12,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00740B",
+      "name": "富邦全球投等債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.185,
+      "status": "actual"
+    },
+    {
+      "code": "00741B",
+      "name": "富邦全球非投等債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.199,
+      "status": "actual"
+    },
+    {
+      "code": "00764B",
+      "name": "群益25年美債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.347,
+      "status": "actual"
+    },
+    {
+      "code": "00772B",
+      "name": "中信高評級公司債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.14,
+      "status": "actual"
+    },
+    {
+      "code": "00773B",
+      "name": "中信優先金融債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.145,
+      "status": "actual"
+    },
+    {
+      "code": "00777B",
+      "name": "凱基AAA至A公司債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.14,
+      "status": "actual"
+    },
+    {
+      "code": "00778B",
+      "name": "凱基金融債20+",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.145,
+      "status": "actual"
+    },
+    {
+      "code": "00779B",
+      "name": "凱基美債25+",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.34,
+      "status": "actual"
+    },
+    {
+      "code": "00781B",
+      "name": "國泰A級科技債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.55,
+      "status": "actual"
+    },
+    {
+      "code": "00792B",
+      "name": "群益A級公司債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.461,
+      "status": "actual"
+    },
+    {
+      "code": "00840B",
+      "name": "凱基IG精選15+",
+      "market": "TPEx",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.13,
+      "status": "actual"
+    },
+    {
+      "code": "00853B",
+      "name": "統一美債10年Aa-A",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.347,
+      "status": "actual"
+    },
+    {
+      "code": "00859B",
+      "name": "群益0-1年美債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.53,
+      "status": "actual"
+    },
+    {
+      "code": "00862B",
+      "name": "中信投資級公司債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.42,
+      "status": "actual"
+    },
+    {
+      "code": "00863B",
+      "name": "中信全球電信債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.42,
+      "status": "actual"
     },
     {
       "code": "00881",
@@ -17984,13 +18128,22 @@
       "status": "announced"
     },
     {
+      "code": "00890B",
+      "name": "凱基ESG BBB 債 15+",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.15,
+      "status": "actual"
+    },
+    {
       "code": "00896",
       "name": "中信綠能及電動車",
       "market": "TWSE",
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 0.3,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00900",
@@ -17999,7 +18152,7 @@
       "category": "高股息",
       "ex_date": "2026-12-16",
       "amount": 0.125,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00915",
@@ -18008,7 +18161,7 @@
       "category": "高股息",
       "ex_date": "2026-12-16",
       "amount": 0.6,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00919",
@@ -18017,7 +18170,7 @@
       "category": "高股息",
       "ex_date": "2026-12-16",
       "amount": 1.25,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00921",
@@ -18026,7 +18179,7 @@
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 0.8,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00926",
@@ -18035,7 +18188,16 @@
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 1.9,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00933B",
+      "name": "國泰10Y+金融債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.073,
+      "status": "actual"
     },
     {
       "code": "00934",
@@ -18044,7 +18206,16 @@
       "category": "高股息",
       "ex_date": "2026-12-16",
       "amount": 0.4,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00937B",
+      "name": "群益ESG投等債20+",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.072,
+      "status": "actual"
     },
     {
       "code": "00943",
@@ -18053,7 +18224,7 @@
       "category": "高股息",
       "ex_date": "2026-12-16",
       "amount": 0.22,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00944",
@@ -18071,7 +18242,16 @@
       "category": "債券型",
       "ex_date": "2026-12-16",
       "amount": 0.097,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00948B",
+      "name": "中信優息投資級債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.045,
+      "status": "actual"
     },
     {
       "code": "00952",
@@ -18080,7 +18260,25 @@
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 0.12,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00955",
+      "name": "中信日本商社",
+      "market": "TPEx",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 1.1,
+      "status": "actual"
+    },
+    {
+      "code": "00957B",
+      "name": "兆豐US優選投等債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.066,
+      "status": "actual"
     },
     {
       "code": "00961",
@@ -18089,7 +18287,7 @@
       "category": "高股息",
       "ex_date": "2026-12-16",
       "amount": 0.06,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00963",
@@ -18098,7 +18296,7 @@
       "category": "高股息",
       "ex_date": "2026-12-16",
       "amount": 0.1,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00964",
@@ -18107,7 +18305,7 @@
       "category": "高股息",
       "ex_date": "2026-12-16",
       "amount": 0.08,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00971",
@@ -18128,13 +18326,40 @@
       "status": "announced"
     },
     {
+      "code": "00980D",
+      "name": "主動聯博投等入息",
+      "market": "TPEx",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.114,
+      "status": "actual"
+    },
+    {
+      "code": "00980T",
+      "name": "平衡凱基美國TOP",
+      "market": "TPEx",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.345,
+      "status": "actual"
+    },
+    {
       "code": "00981A",
       "name": "主動統一台股增長",
       "market": "TWSE",
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 0.16,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00981D",
+      "name": "主動中信非投等債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.072,
+      "status": "actual"
     },
     {
       "code": "00981T",
@@ -18143,7 +18368,16 @@
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 0.082,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00982B",
+      "name": "FT投資級債20+",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.045,
+      "status": "actual"
     },
     {
       "code": "00982D",
@@ -18152,7 +18386,7 @@
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 0.052,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00983D",
@@ -18161,7 +18395,25 @@
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 0.061,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00985D",
+      "name": "主動貝萊德優投等",
+      "market": "TPEx",
+      "category": "一般股票型",
+      "ex_date": "2026-12-16",
+      "amount": 0.061,
+      "status": "actual"
+    },
+    {
+      "code": "00988B",
+      "name": "玉山嚴選非投債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.151,
+      "status": "actual"
     },
     {
       "code": "00991B",
@@ -18170,7 +18422,16 @@
       "category": "債券型",
       "ex_date": "2026-12-16",
       "amount": 0.074,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00992B",
+      "name": "街口優息非投債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-16",
+      "amount": 0.1,
+      "status": "actual"
     },
     {
       "code": "00999A",
