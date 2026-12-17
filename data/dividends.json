@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-17T07:57:40.928472+08:00",
+  "updated_at": "2026-12-18T05:56:21.024604+08:00",
   "events": [
-    {
-      "code": "00936",
-      "name": "台新永續高息中小",
-      "market": "TWSE",
-      "category": "高股息",
-      "ex_date": "2024-12-16",
-      "amount": 0.05,
-      "status": "actual"
-    },
-    {
-      "code": "00942B",
-      "name": "台新美A公司債20+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2024-12-16",
-      "amount": 0.07,
-      "status": "actual"
-    },
     {
       "code": "00687B",
       "name": "國泰20年美債",
@@ -9416,15 +9398,6 @@
       "status": "actual"
     },
     {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-02-02",
-      "amount": 0.048,
-      "status": "actual"
-    },
-    {
       "code": "00946",
       "name": "群益科技高息成長",
       "market": "TWSE",
@@ -10172,15 +10145,6 @@
       "status": "actual"
     },
     {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-03-11",
-      "amount": 0.048,
-      "status": "actual"
-    },
-    {
       "code": "00946",
       "name": "群益科技高息成長",
       "market": "TWSE",
@@ -10871,15 +10835,6 @@
       "category": "債券型",
       "ex_date": "2026-03-31",
       "amount": 0.068,
-      "status": "actual"
-    },
-    {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-03-31",
-      "amount": 0.043,
       "status": "actual"
     },
     {
@@ -11756,15 +11711,6 @@
       "status": "actual"
     },
     {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-05-04",
-      "amount": 0.043,
-      "status": "actual"
-    },
-    {
       "code": "00946",
       "name": "群益科技高息成長",
       "market": "TWSE",
@@ -12500,15 +12446,6 @@
       "category": "債券型",
       "ex_date": "2026-06-02",
       "amount": 0.048,
-      "status": "actual"
-    },
-    {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-06-02",
-      "amount": 0.042,
       "status": "actual"
     },
     {
@@ -13265,15 +13202,6 @@
       "category": "一般股票型",
       "ex_date": "2026-07-02",
       "amount": 0.085,
-      "status": "actual"
-    },
-    {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-07-02",
-      "amount": 0.042,
       "status": "actual"
     },
     {
@@ -14258,15 +14186,6 @@
       "status": "actual"
     },
     {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-07-31",
-      "amount": 0.042,
-      "status": "actual"
-    },
-    {
       "code": "00946",
       "name": "群益科技高息成長",
       "market": "TWSE",
@@ -15074,15 +14993,6 @@
       "category": "一般股票型",
       "ex_date": "2026-09-01",
       "amount": 0.085,
-      "status": "actual"
-    },
-    {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-09-01",
-      "amount": 0.042,
       "status": "actual"
     },
     {
@@ -15956,15 +15866,6 @@
       "category": "一般股票型",
       "ex_date": "2026-10-05",
       "amount": 0.085,
-      "status": "actual"
-    },
-    {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-10-05",
-      "amount": 0.042,
       "status": "actual"
     },
     {
@@ -16940,15 +16841,6 @@
       "status": "actual"
     },
     {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-11-03",
-      "amount": 0.022,
-      "status": "actual"
-    },
-    {
       "code": "00946",
       "name": "群益科技高息成長",
       "market": "TWSE",
@@ -17786,15 +17678,6 @@
       "status": "actual"
     },
     {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2026-12-01",
-      "amount": 0.02,
-      "status": "actual"
-    },
-    {
       "code": "00406A",
       "name": "主動中信台灣收益",
       "market": "TWSE",
@@ -18125,7 +18008,7 @@
       "category": "一般股票型",
       "ex_date": "2026-12-16",
       "amount": 1.35,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00890B",
@@ -18449,7 +18332,7 @@
       "category": "債券型",
       "ex_date": "2026-12-17",
       "amount": 0.39,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00711B",
@@ -18458,7 +18341,7 @@
       "category": "債券型",
       "ex_date": "2026-12-17",
       "amount": 0.2,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00712",
@@ -18467,7 +18350,7 @@
       "category": "高股息",
       "ex_date": "2026-12-17",
       "amount": 0.195,
-      "status": "announced"
+      "status": "actual"
     },
     {
       "code": "00929",
@@ -18476,7 +18359,25 @@
       "category": "高股息",
       "ex_date": "2026-12-17",
       "amount": 0.38,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00986D",
+      "name": "主動復華金融債息",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-17",
+      "amount": 0.09,
+      "status": "actual"
+    },
+    {
+      "code": "00998A",
+      "name": "主動復華金融股息",
+      "market": "TPEx",
+      "category": "一般股票型",
+      "ex_date": "2026-12-17",
+      "amount": 0.38,
+      "status": "actual"
     },
     {
       "code": "00728",
@@ -18539,6 +18440,15 @@
       "category": "一般股票型",
       "ex_date": "2027-01-04",
       "amount": 0.085,
+      "status": "announced"
+    },
+    {
+      "code": "00946",
+      "name": "群益科技高息成長",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2027-01-06",
+      "amount": 0.058,
       "status": "announced"
     }
   ]
