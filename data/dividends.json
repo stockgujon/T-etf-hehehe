@@ -1,105 +1,6 @@
 {
-  "updated_at": "2026-12-21T05:13:51.294020+08:00",
+  "updated_at": "2026-12-22T08:15:01.249257+08:00",
   "events": [
-    {
-      "code": "00710B",
-      "name": "復華彭博非投等債",
-      "market": "TWSE",
-      "category": "債券型",
-      "ex_date": "2024-12-18",
-      "amount": 0.26,
-      "status": "actual"
-    },
-    {
-      "code": "00711B",
-      "name": "復華彭博新興債",
-      "market": "TWSE",
-      "category": "債券型",
-      "ex_date": "2024-12-18",
-      "amount": 0.19,
-      "status": "actual"
-    },
-    {
-      "code": "00712",
-      "name": "復華富時不動產",
-      "market": "TWSE",
-      "category": "高股息",
-      "ex_date": "2024-12-18",
-      "amount": 0.185,
-      "status": "actual"
-    },
-    {
-      "code": "00929",
-      "name": "復華台灣科技優息",
-      "market": "TWSE",
-      "category": "高股息",
-      "ex_date": "2024-12-18",
-      "amount": 0.05,
-      "status": "actual"
-    },
-    {
-      "code": "00728",
-      "name": "第一金工業30",
-      "market": "TWSE",
-      "category": "一般股票型",
-      "ex_date": "2024-12-19",
-      "amount": 0.771,
-      "status": "actual"
-    },
-    {
-      "code": "00918",
-      "name": "大華優利高填息30",
-      "market": "TWSE",
-      "category": "高股息",
-      "ex_date": "2024-12-19",
-      "amount": 0.84,
-      "status": "actual"
-    },
-    {
-      "code": "00764B",
-      "name": "群益25年美債",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2024-12-20",
-      "amount": 0.362,
-      "status": "actual"
-    },
-    {
-      "code": "00792B",
-      "name": "群益A級公司債",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2024-12-20",
-      "amount": 0.441,
-      "status": "actual"
-    },
-    {
-      "code": "00859B",
-      "name": "群益0-1年美債",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2024-12-20",
-      "amount": 0.373,
-      "status": "actual"
-    },
-    {
-      "code": "00919",
-      "name": "群益台灣精選高息",
-      "market": "TWSE",
-      "category": "高股息",
-      "ex_date": "2024-12-20",
-      "amount": 0.72,
-      "status": "actual"
-    },
-    {
-      "code": "00937B",
-      "name": "群益ESG投等債20+",
-      "market": "TPEx",
-      "category": "債券型",
-      "ex_date": "2024-12-20",
-      "amount": 0.082,
-      "status": "actual"
-    },
     {
       "code": "00836B",
       "name": "永豐10年A公司債",
@@ -18137,13 +18038,58 @@
       "status": "actual"
     },
     {
+      "code": "00697B",
+      "name": "元大美債7-10",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-21",
+      "amount": 0.33,
+      "status": "actual"
+    },
+    {
       "code": "00713",
       "name": "元大台灣高息低波",
       "market": "TWSE",
       "category": "高股息",
       "ex_date": "2026-12-21",
       "amount": 1.25,
-      "status": "announced"
+      "status": "actual"
+    },
+    {
+      "code": "00751B",
+      "name": "元大AAA至A公司債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-21",
+      "amount": 0.43,
+      "status": "actual"
+    },
+    {
+      "code": "00787B",
+      "name": "元大10年IG醫療債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-21",
+      "amount": 0.41,
+      "status": "actual"
+    },
+    {
+      "code": "00967B",
+      "name": "元大優息美債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-21",
+      "amount": 0.033,
+      "status": "actual"
+    },
+    {
+      "code": "00968B",
+      "name": "元大優息投等債",
+      "market": "TPEx",
+      "category": "債券型",
+      "ex_date": "2026-12-21",
+      "amount": 0.043,
+      "status": "actual"
     },
     {
       "code": "00907",
@@ -18191,12 +18137,39 @@
       "status": "announced"
     },
     {
+      "code": "00953B",
+      "name": "群益優選非投等債",
+      "market": "TWSE",
+      "category": "債券型",
+      "ex_date": "2027-01-06",
+      "amount": 0.067,
+      "status": "announced"
+    },
+    {
+      "code": "00985B",
+      "name": "群益ESG投等債0-5",
+      "market": "TWSE",
+      "category": "債券型",
+      "ex_date": "2027-01-06",
+      "amount": 0.053,
+      "status": "announced"
+    },
+    {
       "code": "00400A",
       "name": "主動國泰動能高息",
       "market": "TWSE",
       "category": "高股息",
       "ex_date": "2027-01-07",
       "amount": 0.03,
+      "status": "announced"
+    },
+    {
+      "code": "00940",
+      "name": "元大台灣價值高息",
+      "market": "TWSE",
+      "category": "高股息",
+      "ex_date": "2027-01-07",
+      "amount": 0.06,
       "status": "announced"
     }
   ]
